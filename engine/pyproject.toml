@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "floodastra"
+version = "1.9.0"
+description = "FloodAstra+: modular, fully coupled 1D-2D GPU flood model (macOS MLX and NVIDIA CUDA)"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "MIR Lab, IIT Gandhinagar" }]
+dependencies = ["numpy>=2.0"]
+
+[project.optional-dependencies]
+mlx = ["mlx>=0.31; sys_platform == 'darwin'"]
+cuda = ["cupy-cuda13x>=13.6; sys_platform == 'linux'"]
+dev = ["pytest>=8", "hypothesis>=6", "ruff>=0.6", "mypy>=1.11", "pre-commit>=3.8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/floodastra"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+  "unit: fast unit tests",
+  "analytic: analytic verification cases",
+  "regression: frozen reference comparisons",
+  "parity: cross-backend (NumPy/MLX/CUDA) comparisons",
+  "intermodel: comparisons against other models",
+  "slow: long-running tests",
+  "legacy: tests imported unchanged from flood_model",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["src/floodastra/core", "tests/legacy"]  # imported legacy code: linted after refactor
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+exclude = ["src/floodastra/core/", "tests/legacy/"]

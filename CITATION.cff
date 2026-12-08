@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Shared drainage outages and neighbourhood flood storage: coupled 1D-2D model, city cases and scoring code"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+license: Apache-2.0
+version: "1.9.0"
+date-released: "2026-12-08"
+repository-code: "https://github.com/udit1408/shared-drainage-flood-storage-reproducibility"
+authors:
+  - family-names: Bhatia
+    given-names: Udit
+    affiliation: "Indian Institute of Technology Gandhinagar"
+  - family-names: Kumar
+    given-names: Ashish
+    affiliation: "Indian Institute of Technology Gandhinagar"
+  - family-names: Saxena
+    given-names: Sampada
+    affiliation: "AIResQ ClimSols, IIT Gandhinagar Research Park"

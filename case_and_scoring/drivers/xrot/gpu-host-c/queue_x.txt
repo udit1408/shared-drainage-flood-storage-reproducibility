@@ -1,0 +1,12 @@
+# id | city | event | pumps file | static tag ('-' = none) | extra args ('-' = none). Locks A21/A22. Edited only to move lines to another host.
+XJKT-0-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_on.npz | - | -
+XJKT-0-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_outage.npz | - | -
+XJKT-A-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_on.npz | _XJKT-A | -
+XJKT-A-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_outage.npz | _XJKT-A | -
+XJKT-W-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_W_on.npz | - | -
+XJKT-W-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_W_outage.npz | - | -
+XJKT-AB-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_W_on.npz | _XJKT-A | -
+XJKT-AB-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_W_outage.npz | _XJKT-A | -
+XJKT-0raw-on | jakarta_pluit | ev20200101raw | derived/jakarta_pluit/pumps_on.npz | - | -
+XJKT-0R-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_on.npz | - | -
+XJKT-0R-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_outage.npz | - | -

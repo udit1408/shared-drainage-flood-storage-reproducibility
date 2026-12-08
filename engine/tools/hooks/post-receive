@@ -1,0 +1,20 @@
+#!/bin/bash
+# DGX gate (install in the bare repo): test every pushed commit on CUDA in a scratch tree.
+# Results: <bare repo>/ci/<commit>.log and ci/latest (PASS/FAIL line).
+REPO="$(pwd)"
+VENV="${FLOODASTRA_CI_VENV:-$HOME/lab_research/floodastra_plus/.venv}"
+mkdir -p "$REPO/ci"
+while read -r old new ref; do
+  [ "$new" = "0000000000000000000000000000000000000000" ] && continue
+  (
+    tmp=$(mktemp -d)
+    git --git-dir="$REPO" archive "$new" | tar -x -C "$tmp"
+    cd "$tmp" && PYTHONPATH="$tmp/src" "$VENV/bin/python" -m pytest -q --mlx-via-cupy -p no:cacheprovider \
+      > "$REPO/ci/$new.log" 2>&1
+    s=$?
+    line="$(date '+%F %T') $ref ${new:0:7} $([ $s -eq 0 ] && echo PASS || echo FAIL) $(tail -1 "$REPO/ci/$new.log")"
+    echo "$line" >> "$REPO/ci/history"; echo "$line" > "$REPO/ci/latest"
+    rm -rf "$tmp"
+  ) > /dev/null 2>&1 < /dev/null &
+done
+echo "DGX CI: testing in background; see ci/latest in the bare repo"

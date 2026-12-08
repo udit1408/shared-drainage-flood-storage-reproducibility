@@ -1,0 +1,10 @@
+#!/bin/bash
+# Mac gate: the full test suite must pass before a push (install: tools/hooks/install.sh).
+# Skip once with FLOODASTRA_SKIP_TESTS=1 git push ...
+[ "$FLOODASTRA_SKIP_TESTS" = "1" ] && exit 0
+PY="${FLOODASTRA_PYTHON:-$HOME/.venvs/floodastra-plus/bin/python}"
+echo "pre-push: running tests ($PY)" >&2
+"$PY" -m pytest -q -x > /tmp/floodastra_prepush.log 2>&1
+status=$?
+tail -3 /tmp/floodastra_prepush.log >&2
+exit $status

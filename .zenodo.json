@@ -1,0 +1,27 @@
+{
+  "title": "Shared drainage outages and neighbourhood flood storage: coupled 1D-2D model, city cases and scoring code",
+  "upload_type": "software",
+  "description": "Code-only release accompanying 'Outages of shared drainage set the limits of neighbourhood flood storage'. Contains the coupled 1D-2D GPU-accelerated shallow-water hydrodynamic solver (release R1.9, engine commit 5edbc09), city case setup scripts, launch drivers, and exposure scoring code under the Apache License 2.0. Contains no input datasets or simulation outputs.",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Bhatia, Udit",
+      "affiliation": "Indian Institute of Technology Gandhinagar"
+    },
+    {
+      "name": "Kumar, Ashish",
+      "affiliation": "Indian Institute of Technology Gandhinagar"
+    },
+    {
+      "name": "Saxena, Sampada",
+      "affiliation": "AIResQ ClimSols, IIT Gandhinagar Research Park"
+    }
+  ],
+  "keywords": [
+    "urban flooding",
+    "coupled 1D-2D shallow-water equations",
+    "shared drainage",
+    "flood storage",
+    "GPU hydrodynamics"
+  ]
+}

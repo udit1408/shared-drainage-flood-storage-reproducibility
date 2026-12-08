@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+# never commit large data, results or secrets
+*.tif
+*.tiff
+*.nc
+*.zarr/
+*.npz
+*.dfs0
+*.dfs2
+*.dfsu
+*.res1d
+/runs/
+/outputs/
+/data/
+.env
+*.key
+*.pem

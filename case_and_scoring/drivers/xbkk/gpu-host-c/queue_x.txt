@@ -1,0 +1,6 @@
+# id | city | event | pumps file | static tag ('-' = none) | extra args ('-' = none). Lock A35 (X-BKK). arm-0 pair first.
+XBKK-0-on | bangkok_dd | ev20260924dd | derived/bangkok_dd/pumps_on.npz | - | -
+XBKK-0-out | bangkok_dd | ev20260924dd | derived/bangkok_dd/pumps_out.npz | - | -
+XBKK-A-on | bangkok_dd | ev20260924dd | derived/bangkok_dd/pumps_on.npz | _XBKK-A | -
+XBKK-A-out | bangkok_dd | ev20260924dd | derived/bangkok_dd/pumps_out.npz | _XBKK-A | -
+XBKK-0R-out | bangkok_dd | ev20260924dd | derived/bangkok_dd/pumps_out.npz | - | -

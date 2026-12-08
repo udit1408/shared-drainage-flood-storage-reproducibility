@@ -1,0 +1,21 @@
+# id | city | event | pumps file | static tag ('-' = none) | extra args ('-' = none). Locks A21/A22. Edited only to move lines to another host.
+XJKT-0-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_on.npz | - | -
+XJKT-0-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_outage.npz | - | -
+XROT-0-on | rotterdam | ev20110714 | derived/rotterdam/pumps_on.npz | - | -
+XROT-0-out | rotterdam | ev20110714 | derived/rotterdam/pumps_outage.npz | - | -
+XJKT-A-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_on.npz | _XJKT-A | -
+XJKT-A-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_outage.npz | _XJKT-A | -
+XJKT-W-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_W_on.npz | - | -
+XJKT-W-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_W_outage.npz | - | -
+XJKT-AB-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_W_on.npz | _XJKT-A | -
+XJKT-AB-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_W_outage.npz | _XJKT-A | -
+XROT-A-on | rotterdam | ev20110714 | derived/rotterdam/pumps_on.npz | _XROT-A | -
+XROT-A-out | rotterdam | ev20110714 | derived/rotterdam/pumps_outage.npz | _XROT-A | -
+XROT-W-on | rotterdam | ev20110714 | derived/rotterdam/pumps_W_on.npz | - | -
+XROT-W-out | rotterdam | ev20110714 | derived/rotterdam/pumps_W_outage.npz | - | -
+XROT-AB-on | rotterdam | ev20110714 | derived/rotterdam/pumps_W_on.npz | _XROT-A | -
+XROT-AB-out | rotterdam | ev20110714 | derived/rotterdam/pumps_W_outage.npz | _XROT-A | -
+XJKT-0raw-on | jakarta_pluit | ev20200101raw | derived/jakarta_pluit/pumps_on.npz | - | -
+XJKT-0R-on | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_on.npz | - | -
+XJKT-0R-out | jakarta_pluit | ev20200101 | derived/jakarta_pluit/pumps_outage.npz | - | -
+XROT-0R-out | rotterdam | ev20110714 | derived/rotterdam/pumps_outage.npz | - | -
